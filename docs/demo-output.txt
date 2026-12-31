@@ -1,11 +1,11 @@
-[LAB09] 3 tiến trình TCP | Alice=4120 | KDC=37552 | Bob=31756
+[LAB09] 3 tiến trình TCP | Alice=31072 | KDC=20708 | Bob=39052
 [INFO] Nonce hiển thị rút gọn; giá trị đầy đủ có trong trace.
 
 [PHẦN 1] Xác thực KDC và Secure RPC (slide 40)
-[CLIENT] Xin khóa phiên cho Server_Bob | R_A=82ed4c2b…8937.
+[CLIENT] Xin khóa phiên cho Server_Bob | R_A=41f3cbfe…6a4a.
 [KDC] Đã tạo khóa phiên K_AB và Ticket_Bob.
 [CLIENT] Đã kiểm tra R_A/Bob và chuyển Ticket_Bob đến server.
-[SERVER] Đã giải mã ticket; gửi challenge R_B=76393164…7261.
+[SERVER] Đã giải mã ticket; gửi challenge R_B=30393886…7807.
 [CLIENT] Đã gửi đáp án R_B - 1 (mã hóa bằng K_AB).
 [SERVER] Đáp án R_B - 1 hợp lệ; xác thực hai phía hoàn tất.
 [CLIENT] Đã thiết lập Secure Channel với Server_Bob.
@@ -19,10 +19,10 @@
 [CHECK] Balance=500 | revision trước=1, sau=1 | ĐẠT.
 
 [PHẦN 3] Chống phát lại: nonce chỉ dùng một lần
-[CLIENT] Ghi hợp lệ Balance=500 | nonce=a7b17a13…a56d | revision=2.
-[CLIENT] Đã phát lại nguyên gói vừa ghi | cùng nonce=a7b17a13…a56d.
+[CLIENT] Ghi hợp lệ Balance=500 | nonce=9167d844…c6f8 | revision=2.
+[CLIENT] Đã phát lại nguyên gói vừa ghi | cùng nonce=9167d844…c6f8.
 [SERVER] REPLAY - nonce đã dùng, từ chối thực thi lần hai.
 [CHECK] Balance=500 | revision trước phát lại=2, sau=2 | ĐẠT.
 
 [RESULT] ĐẠT 3/3 phần | KDC/Bob đã dừng, cổng TCP đã đóng.
-[LOG] .\runs\20261228-113851-e7cccdc2\summary.json
+[LOG] runs\20261231-092152-368b9c1c\summary.json
